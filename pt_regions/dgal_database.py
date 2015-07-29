@@ -1,3 +1,5 @@
+# -*- coding: utf-8 -*-
+
 """
  This module contains 1 function, `get_counties`, that returns all counties
  with respective NIFs.
@@ -8,7 +10,7 @@
  which was:
  1. exported to TSV via "save as..." "UTF-16 Unicode Text" in excel.
  2. converted to utf-8 via a text program.
- 3. saved in `contracts/DGAL_data/DGAL_Freguesias_2014_V7_utf8.txt`
+ 3. saved in `raw_data/DGAL_Freguesias_2014_V7_utf8.txt`
 """
 import csv
 
